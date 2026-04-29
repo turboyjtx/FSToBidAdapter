@@ -1,0 +1,6 @@
+framework module TBFissionAdapter {
+  umbrella header "TBFissionAdapter.h"
+  export *
+
+  module * { export * }
+}
